@@ -6,7 +6,7 @@
 1. **Use only what is visible in the screenshot.** Server requests, scrolling behaviour and HTML code do not count as evidence.
 2. **Compositions can be nested.** A header can contain a navigation. Mark both.
 3. **Mark only the visible part.** If a composition is cut off, the box stops at the edge of the image.
-4. **When in doubt, do not mark it.** Write the case down
+4. **When in doubt, do not mark it.** Write the case down.
 
 ## Form
 

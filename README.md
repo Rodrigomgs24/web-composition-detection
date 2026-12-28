@@ -33,7 +33,7 @@ Some studies already deal with groups:
 - Xie et al. [`xie2022perceptual`] group elements without training, based on Gestalt principles.
 - Xiao et al. [`xiao2024semantic`] train a detector of semantic groups in mobile interfaces.
 
-This project is closer to the second, but it targets web pages and larger blocks, such a whole forms.
+This project is closer to the second, but it targets web pages and larger blocks, such as whole forms.
 
 The keys refer to [`references.bib`](references.bib).
 
