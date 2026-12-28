@@ -46,4 +46,4 @@ I start with websites only: reliable results on one type of interface are better
   
 ## Status
 
-Just started. There is no code yet.
+Early stage. The code  finds forms in a web page and draws a box around their title and content
