@@ -8,8 +8,9 @@ CONTENT = "label, input, select, textarea, button, a"
 
 OUTPUT.parent.mkdir(exist_ok=True)
 
-""" Drawn smallest rectangle around the visible content of a form"""
 def content_box(form: Locator) -> tuple[float, float, float, float] | None:
+    """ Drawn smallest rectangle around the visible content of a form"""
+
     boxes = [item.bounding_box() for item in form.locator(CONTENT).all()]
     visible = [box for box in boxes if box is not None]
     if not visible:
@@ -40,5 +41,4 @@ with sync_playwright() as p:
             continue
         print(box)
         draw.rectangle(box, outline='red', width=3)
-        
-        image.save(OUTPUT)
+    image.save(OUTPUT)
